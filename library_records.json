@@ -1,0 +1,961 @@
+[
+    {
+        "Book ID": "B001",
+        "Title": "The Silent Patient",
+        "Author": "Alex Michaelides",
+        "Category": "Thriller",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B002",
+        "Title": "Atomic Habits",
+        "Author": "James Clear",
+        "Category": "Self-Help",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B003",
+        "Title": "The Alchemist",
+        "Author": "Paulo Coelho",
+        "Category": "Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B004",
+        "Title": "Ikigai",
+        "Author": "H\u00e9ctor Garc\u00eda and Francesc Miralles",
+        "Category": "Self-Help",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B005",
+        "Title": "Educated",
+        "Author": "Tara Westover",
+        "Category": "Memoir",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B006",
+        "Title": "The Book Thief",
+        "Author": "Markus Zusak",
+        "Category": "Historical Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B007",
+        "Title": "The Great Gatsby",
+        "Author": "F. Scott Fitzgerald",
+        "Category": "Classic",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B008",
+        "Title": "To Kill a Mockingbird",
+        "Author": "Harper Lee",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B009",
+        "Title": "1984",
+        "Author": "George Orwell",
+        "Category": "Dystopian",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B010",
+        "Title": "Pride and Prejudice",
+        "Author": "Jane Austen",
+        "Category": "Romance",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B011",
+        "Title": "The Hobbit",
+        "Author": "J.R.R. Tolkien",
+        "Category": "Fantasy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B012",
+        "Title": "Harry Potter and the Philosopher's Stone",
+        "Author": "J.K. Rowling",
+        "Category": "Fantasy",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B013",
+        "Title": "The Catcher in the Rye",
+        "Author": "J.D. Salinger",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B014",
+        "Title": "The Kite Runner",
+        "Author": "Khaled Hosseini",
+        "Category": "Historical Fiction",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B015",
+        "Title": "A Thousand Splendid Suns",
+        "Author": "Khaled Hosseini",
+        "Category": "Historical Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B016",
+        "Title": "The Fault in Our Stars",
+        "Author": "John Green",
+        "Category": "Young Adult",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B017",
+        "Title": "The Hunger Games",
+        "Author": "Suzanne Collins",
+        "Category": "Dystopian",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B018",
+        "Title": "Divergent",
+        "Author": "Veronica Roth",
+        "Category": "Dystopian",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B019",
+        "Title": "The Da Vinci Code",
+        "Author": "Dan Brown",
+        "Category": "Mystery",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B020",
+        "Title": "Angels and Demons",
+        "Author": "Dan Brown",
+        "Category": "Mystery",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B021",
+        "Title": "Murder on the Orient Express",
+        "Author": "Agatha Christie",
+        "Category": "Mystery",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B022",
+        "Title": "And Then There Were None",
+        "Author": "Agatha Christie",
+        "Category": "Mystery",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B023",
+        "Title": "The Girl on the Train",
+        "Author": "Paula Hawkins",
+        "Category": "Thriller",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B024",
+        "Title": "Gone Girl",
+        "Author": "Gillian Flynn",
+        "Category": "Thriller",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B025",
+        "Title": "The Shining",
+        "Author": "Stephen King",
+        "Category": "Horror",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B026",
+        "Title": "It",
+        "Author": "Stephen King",
+        "Category": "Horror",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B027",
+        "Title": "The Midnight Library",
+        "Author": "Matt Haig",
+        "Category": "Fantasy",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B028",
+        "Title": "Eleanor Oliphant Is Completely Fine",
+        "Author": "Gail Honeyman",
+        "Category": "Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B029",
+        "Title": "Where the Crawdads Sing",
+        "Author": "Delia Owens",
+        "Category": "Fiction",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B030",
+        "Title": "Little Women",
+        "Author": "Louisa May Alcott",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B031",
+        "Title": "Jane Eyre",
+        "Author": "Charlotte Bront\u00eb",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B032",
+        "Title": "Wuthering Heights",
+        "Author": "Emily Bront\u00eb",
+        "Category": "Classic",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B033",
+        "Title": "The Picture of Dorian Gray",
+        "Author": "Oscar Wilde",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B034",
+        "Title": "Frankenstein",
+        "Author": "Mary Shelley",
+        "Category": "Classic",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B035",
+        "Title": "Dracula",
+        "Author": "Bram Stoker",
+        "Category": "Horror",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B036",
+        "Title": "The Old Man and the Sea",
+        "Author": "Ernest Hemingway",
+        "Category": "Classic",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B037",
+        "Title": "Animal Farm",
+        "Author": "George Orwell",
+        "Category": "Political Fiction",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B038",
+        "Title": "Brave New World",
+        "Author": "Aldous Huxley",
+        "Category": "Dystopian",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B039",
+        "Title": "Fahrenheit 451",
+        "Author": "Ray Bradbury",
+        "Category": "Science Fiction",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B040",
+        "Title": "The Martian",
+        "Author": "Andy Weir",
+        "Category": "Science Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B041",
+        "Title": "Project Hail Mary",
+        "Author": "Andy Weir",
+        "Category": "Science Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B042",
+        "Title": "Dune",
+        "Author": "Frank Herbert",
+        "Category": "Science Fiction",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B043",
+        "Title": "Foundation",
+        "Author": "Isaac Asimov",
+        "Category": "Science Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B044",
+        "Title": "The Name of the Wind",
+        "Author": "Patrick Rothfuss",
+        "Category": "Fantasy",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B045",
+        "Title": "A Game of Thrones",
+        "Author": "George R.R. Martin",
+        "Category": "Fantasy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B046",
+        "Title": "The Lord of the Rings",
+        "Author": "J.R.R. Tolkien",
+        "Category": "Fantasy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B047",
+        "Title": "The Chronicles of Narnia",
+        "Author": "C.S. Lewis",
+        "Category": "Fantasy",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B048",
+        "Title": "The Lion, the Witch and the Wardrobe",
+        "Author": "C.S. Lewis",
+        "Category": "Fantasy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B049",
+        "Title": "The Little Prince",
+        "Author": "Antoine de Saint-Exup\u00e9ry",
+        "Category": "Children",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B050",
+        "Title": "Charlotte's Web",
+        "Author": "E.B. White",
+        "Category": "Children",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B051",
+        "Title": "Matilda",
+        "Author": "Roald Dahl",
+        "Category": "Children",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B052",
+        "Title": "Charlie and the Chocolate Factory",
+        "Author": "Roald Dahl",
+        "Category": "Children",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B053",
+        "Title": "The Very Hungry Caterpillar",
+        "Author": "Eric Carle",
+        "Category": "Children",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B054",
+        "Title": "Sapiens",
+        "Author": "Yuval Noah Harari",
+        "Category": "History",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B055",
+        "Title": "Homo Deus",
+        "Author": "Yuval Noah Harari",
+        "Category": "History",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B056",
+        "Title": "21 Lessons for the 21st Century",
+        "Author": "Yuval Noah Harari",
+        "Category": "Non-Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B057",
+        "Title": "Thinking, Fast and Slow",
+        "Author": "Daniel Kahneman",
+        "Category": "Psychology",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B058",
+        "Title": "The Power of Habit",
+        "Author": "Charles Duhigg",
+        "Category": "Self-Help",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B059",
+        "Title": "Deep Work",
+        "Author": "Cal Newport",
+        "Category": "Productivity",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B060",
+        "Title": "The 7 Habits of Highly Effective People",
+        "Author": "Stephen R. Covey",
+        "Category": "Self-Help",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B061",
+        "Title": "How to Win Friends and Influence People",
+        "Author": "Dale Carnegie",
+        "Category": "Self-Help",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B062",
+        "Title": "Rich Dad Poor Dad",
+        "Author": "Robert T. Kiyosaki",
+        "Category": "Finance",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B063",
+        "Title": "The Psychology of Money",
+        "Author": "Morgan Housel",
+        "Category": "Finance",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B064",
+        "Title": "The Intelligent Investor",
+        "Author": "Benjamin Graham",
+        "Category": "Finance",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B065",
+        "Title": "A Brief History of Time",
+        "Author": "Stephen Hawking",
+        "Category": "Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B066",
+        "Title": "Cosmos",
+        "Author": "Carl Sagan",
+        "Category": "Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B067",
+        "Title": "The Selfish Gene",
+        "Author": "Richard Dawkins",
+        "Category": "Science",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B068",
+        "Title": "The Gene",
+        "Author": "Siddhartha Mukherjee",
+        "Category": "Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B069",
+        "Title": "The Immortal Life of Henrietta Lacks",
+        "Author": "Rebecca Skloot",
+        "Category": "Science",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B070",
+        "Title": "Guns, Germs, and Steel",
+        "Author": "Jared Diamond",
+        "Category": "History",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B071",
+        "Title": "The Diary of a Young Girl",
+        "Author": "Anne Frank",
+        "Category": "Memoir",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B072",
+        "Title": "Long Walk to Freedom",
+        "Author": "Nelson Mandela",
+        "Category": "Biography",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B073",
+        "Title": "Steve Jobs",
+        "Author": "Walter Isaacson",
+        "Category": "Biography",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B074",
+        "Title": "Wings of Fire",
+        "Author": "A.P.J. Abdul Kalam",
+        "Category": "Autobiography",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B075",
+        "Title": "My Experiments with Truth",
+        "Author": "M.K. Gandhi",
+        "Category": "Autobiography",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B076",
+        "Title": "The Guide",
+        "Author": "R.K. Narayan",
+        "Category": "Indian Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B077",
+        "Title": "Malgudi Days",
+        "Author": "R.K. Narayan",
+        "Category": "Short Stories",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B078",
+        "Title": "Train to Pakistan",
+        "Author": "Khushwant Singh",
+        "Category": "Historical Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B079",
+        "Title": "The White Tiger",
+        "Author": "Aravind Adiga",
+        "Category": "Indian Fiction",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B080",
+        "Title": "The God of Small Things",
+        "Author": "Arundhati Roy",
+        "Category": "Indian Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B081",
+        "Title": "The Palace of Illusions",
+        "Author": "Chitra Banerjee Divakaruni",
+        "Category": "Mythology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B082",
+        "Title": "The Immortals of Meluha",
+        "Author": "Amish Tripathi",
+        "Category": "Mythology",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B083",
+        "Title": "The Secret of the Nagas",
+        "Author": "Amish Tripathi",
+        "Category": "Mythology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B084",
+        "Title": "The Oath of the Vayuputras",
+        "Author": "Amish Tripathi",
+        "Category": "Mythology",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B085",
+        "Title": "A Suitable Boy",
+        "Author": "Vikram Seth",
+        "Category": "Indian Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B086",
+        "Title": "The Namesake",
+        "Author": "Jhumpa Lahiri",
+        "Category": "Indian Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B087",
+        "Title": "Interpreter of Maladies",
+        "Author": "Jhumpa Lahiri",
+        "Category": "Short Stories",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B088",
+        "Title": "The Blue Umbrella",
+        "Author": "Ruskin Bond",
+        "Category": "Children",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B089",
+        "Title": "The Room on the Roof",
+        "Author": "Ruskin Bond",
+        "Category": "Young Adult",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B090",
+        "Title": "The Discovery of India",
+        "Author": "Jawaharlal Nehru",
+        "Category": "History",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B091",
+        "Title": "India After Gandhi",
+        "Author": "Ramachandra Guha",
+        "Category": "History",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B092",
+        "Title": "The Argumentative Indian",
+        "Author": "Amartya Sen",
+        "Category": "Non-Fiction",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B093",
+        "Title": "An Era of Darkness",
+        "Author": "Shashi Tharoor",
+        "Category": "History",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B094",
+        "Title": "The Great Indian Novel",
+        "Author": "Shashi Tharoor",
+        "Category": "Satire",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B095",
+        "Title": "The Forest of Enchantments",
+        "Author": "Chitra Banerjee Divakaruni",
+        "Category": "Indian Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B096",
+        "Title": "The Henna Artist",
+        "Author": "Alka Joshi",
+        "Category": "Historical Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B097",
+        "Title": "The Covenant of Water",
+        "Author": "Abraham Verghese",
+        "Category": "Historical Fiction",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B098",
+        "Title": "Normal People",
+        "Author": "Sally Rooney",
+        "Category": "Romance",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B099",
+        "Title": "The Seven Husbands of Evelyn Hugo",
+        "Author": "Taylor Jenkins Reid",
+        "Category": "Fiction",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B100",
+        "Title": "Daisy Jones & The Six",
+        "Author": "Taylor Jenkins Reid",
+        "Category": "Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B101",
+        "Title": "The Song of Achilles",
+        "Author": "Madeline Miller",
+        "Category": "Historical Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B102",
+        "Title": "Circe",
+        "Author": "Madeline Miller",
+        "Category": "Fantasy",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B103",
+        "Title": "The House in the Cerulean Sea",
+        "Author": "TJ Klune",
+        "Category": "Fantasy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B104",
+        "Title": "The Thursday Murder Club",
+        "Author": "Richard Osman",
+        "Category": "Mystery",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B105",
+        "Title": "Before the Coffee Gets Cold",
+        "Author": "Toshikazu Kawaguchi",
+        "Category": "Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B106",
+        "Title": "Convenience Store Woman",
+        "Author": "Sayaka Murata",
+        "Category": "Fiction",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B107",
+        "Title": "The Travelling Cat Chronicles",
+        "Author": "Hiro Arikawa",
+        "Category": "Fiction",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B108",
+        "Title": "The Art of War",
+        "Author": "Sun Tzu",
+        "Category": "Philosophy",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B109",
+        "Title": "Meditations",
+        "Author": "Marcus Aurelius",
+        "Category": "Philosophy",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B110",
+        "Title": "Man's Search for Meaning",
+        "Author": "Viktor E. Frankl",
+        "Category": "Psychology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B111",
+        "Title": "The Body Keeps the Score",
+        "Author": "Bessel van der Kolk",
+        "Category": "Psychology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B112",
+        "Title": "Quiet",
+        "Author": "Susan Cain",
+        "Category": "Psychology",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B113",
+        "Title": "Grit",
+        "Author": "Angela Duckworth",
+        "Category": "Psychology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B114",
+        "Title": "Start With Why",
+        "Author": "Simon Sinek",
+        "Category": "Business",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B115",
+        "Title": "Zero to One",
+        "Author": "Peter Thiel",
+        "Category": "Business",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B116",
+        "Title": "The Lean Startup",
+        "Author": "Eric Ries",
+        "Category": "Business",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B117",
+        "Title": "Good to Great",
+        "Author": "Jim Collins",
+        "Category": "Business",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B118",
+        "Title": "The Design of Everyday Things",
+        "Author": "Don Norman",
+        "Category": "Design",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B119",
+        "Title": "Don't Make Me Think",
+        "Author": "Steve Krug",
+        "Category": "Technology",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B120",
+        "Title": "Clean Code",
+        "Author": "Robert C. Martin",
+        "Category": "Technology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B121",
+        "Title": "The Pragmatic Programmer",
+        "Author": "Andrew Hunt and David Thomas",
+        "Category": "Technology",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B122",
+        "Title": "Introduction to Algorithms",
+        "Author": "Thomas H. Cormen et al.",
+        "Category": "Computer Science",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B123",
+        "Title": "Python Crash Course",
+        "Author": "Eric Matthes",
+        "Category": "Computer Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B124",
+        "Title": "Automate the Boring Stuff with Python",
+        "Author": "Al Sweigart",
+        "Category": "Computer Science",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B125",
+        "Title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+        "Author": "Aur\u00e9lien G\u00e9ron",
+        "Category": "Data Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B126",
+        "Title": "Python for Data Analysis",
+        "Author": "Wes McKinney",
+        "Category": "Data Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B127",
+        "Title": "Data Science from Scratch",
+        "Author": "Joel Grus",
+        "Category": "Data Science",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B128",
+        "Title": "The Hundred-Page Machine Learning Book",
+        "Author": "Andriy Burkov",
+        "Category": "Data Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B129",
+        "Title": "Deep Learning",
+        "Author": "Ian Goodfellow, Yoshua Bengio and Aaron Courville",
+        "Category": "Data Science",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B130",
+        "Title": "Practical Statistics for Data Scientists",
+        "Author": "Peter Bruce, Andrew Bruce and Peter Gedeck",
+        "Category": "Data Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B131",
+        "Title": "Storytelling with Data",
+        "Author": "Cole Nussbaumer Knaflic",
+        "Category": "Data Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B132",
+        "Title": "The Data Warehouse Toolkit",
+        "Author": "Ralph Kimball and Margy Ross",
+        "Category": "Technology",
+        "Availability": "Issued"
+    },
+    {
+        "Book ID": "B133",
+        "Title": "Database System Concepts",
+        "Author": "Abraham Silberschatz et al.",
+        "Category": "Computer Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B134",
+        "Title": "Computer Networking: A Top-Down Approach",
+        "Author": "James Kurose and Keith Ross",
+        "Category": "Computer Science",
+        "Availability": "Reserved"
+    },
+    {
+        "Book ID": "B135",
+        "Title": "Operating System Concepts",
+        "Author": "Abraham Silberschatz et al.",
+        "Category": "Computer Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B136",
+        "Title": "Artificial Intelligence: A Modern Approach",
+        "Author": "Stuart Russell and Peter Norvig",
+        "Category": "Computer Science",
+        "Availability": "Available"
+    },
+    {
+        "Book ID": "B137",
+        "Title": "The Pragmatic Programmer: Your Journey to Mastery",
+        "Author": "David Thomas and Andrew Hunt",
+        "Category": "Technology",
+        "Availability": "Issued"
+    }
+]
